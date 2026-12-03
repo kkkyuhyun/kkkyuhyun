@@ -6,7 +6,7 @@
 
 ## 🧑‍💻 Player Profile
 
-안녕하세요. 반복되는 업무를 분석하고 자동화하는 김규현입니다.
+안녕하세요. 일상생활 속 문제를 해결하고자 하는 김규현입니다.
 
 - **Role:** Full-Stack Developer / Big Data Analyst
 - **Main Stack:** Java, Spring, Python, JavaScript, React, Vue
