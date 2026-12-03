@@ -8,7 +8,7 @@
 
 ## 🧑‍💻 Player Profile
 
-안녕하세요. 반복되는 업무를 분석하고 자동화하는 풀스택 개발자 & 빅데이터 분석가 김규현입니다.
+안녕하세요. 반복되는 업무를 분석하고 자동화하는 김규현입니다.
 
 - **Role:** Full-Stack Developer / Big Data Analyst
 - **Main Stack:** Java, Spring, Python, JavaScript, React, Vue
@@ -47,45 +47,6 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
----
-
-## 🎮 Featured Quest
-
-| Quest | Description | Stack |
-|---|---|---|
-| `문서 자동분류 시스템` | 반복 접수 문서의 OCR 판독과 홀짝 분류를 자동화한 업무 개선 프로토타입 | `Python` `FastAPI` `RapidOCR` `React` `TypeScript` |
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkkyuhyun/document-classification-system)
-
-</div>
-
-### Quest Result
-
-```text
-입력: PDF 또는 이미지 문서
-  → OCR로 전산관리번호 후보 추출
-  → 홀수 / 짝수 분류 규칙 적용
-  → 사용자가 최종 확인
-  → 담당자별 폴더로 안전하게 분류
-```
-
-> 실제 업무 데이터와 민감한 문서명은 공개 저장소에 포함하지 않았습니다.
-
----
-
-## 📊 GitHub Status
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kkkyuhyun&show_icons=true&theme=github_dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kkkyuhyun&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
 
