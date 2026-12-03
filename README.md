@@ -1,7 +1,5 @@
 <div align="center">
 
-![Waving](https://capsule-render.vercel.app/api?type=waving&height=220&text=KIM%20KYUHYUN&fontAlign=50&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Big%20Data%20Analyst&descAlign=50&descAlignY=55&color=0:0f2027,50:203a43,100:2c5364)
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+KyuHyun+Kim;I+turn+repetitive+work+into+automation;Full-Stack+Development+%2B+Data+%2B+AI" alt="Typing SVG" />
 
 </div>
@@ -47,13 +45,3 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-<div align="center">
-
-### 📫 Portfolio
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkkyuhyun)
-
-<sub>Building useful systems, one quest at a time.</sub>
-
-</div>
