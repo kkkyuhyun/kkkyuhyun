@@ -8,7 +8,7 @@
 
 안녕하세요. 일상생활 속 문제를 해결하고자 하는 김규현입니다.
 
-- **Role:** Full-Stack Developer / Big Data Analyst
+- **Role:** Full-Stack Developer & Big Data Analyst
 - **Main Stack:** Java, Spring, Python, JavaScript, React, Vue
 - **Interests:** 업무 자동화, 데이터 분석, 백엔드 설계, 웹 서비스 개발
 - **Current Quest:** 실제 업무 문제를 해결하는 프로젝트를 더 빠르고 안정적으로 만들기
